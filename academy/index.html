@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#07111f">
+  <meta name="description" content="Bwayo Hacking Academy Pro — learn ethical hacking and cybersecurity safely.">
+  <title>Bwayo Hacking Academy Pro</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-mark">B</span><span>BWAYO <small>HACKING ACADEMY PRO</small></span></a>
+    <nav><a href="#courses">Courses</a><a href="#labs">Practice labs</a><a href="#membership">Membership</a></nav>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">☰</button>
+  </header>
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">LEARN • PRACTICE • PROTECT</p>
+        <h1>Build skills.<br><span>Defend the digital world.</span></h1>
+        <p class="hero-text">A beginner-friendly academy for ethical hacking, Linux, networking and cybersecurity. Practice only on systems you own or have permission to test.</p>
+        <div class="hero-actions"><a class="btn primary" href="#courses">Explore courses <span>→</span></a><a class="btn ghost" href="#membership">Membership details</a></div>
+        <div class="trust-row"><span>🛡️ Safe learning</span><span>⌨️ Hands-on labs</span><span>📱 Mobile friendly</span></div>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="shield">⌑<b>SECURE</b></div><div class="code-chip chip-one">01 / NETWORKS</div><div class="code-chip chip-two">02 / LINUX</div><div class="code-chip chip-three">03 / DEFENSE</div></div>
+    </section>
+    <section class="stats"><div><strong>4</strong><span>Learning paths</span></div><div><strong>12</strong><span>Starter lessons</span></div><div><strong>100%</strong><span>Permission-based practice</span></div></section>
+    <section class="section" id="courses">
+      <div class="section-heading"><p class="eyebrow">YOUR LEARNING PATH</p><h2>Start with the fundamentals</h2><p>Choose a topic and work through short lessons at your own pace.</p></div>
+      <div class="course-grid" id="courseGrid"></div>
+    </section>
+    <section class="lab-section" id="labs"><div><p class="eyebrow">PRACTICE RESPONSIBLY</p><h2>Learn by doing, safely.</h2><p>Use guided exercises, local demo targets and intentionally vulnerable training environments. Never scan, access or disrupt someone else's device or network without explicit permission.</p><a class="btn primary" href="#courses">Browse learning paths →</a></div><div class="terminal"><div class="terminal-head"><i></i><i></i><i></i><span>safe-lab — lesson preview</span></div><pre><span class="term-green">$</span> whoami
+student
+<span class="term-green">$</span> echo "Practice with permission"
+Practice with permission
+<span class="term-green">$</span> <span class="cursor">▌</span></pre><small>Illustrative terminal only — no commands are run.</small></div></section>
+    <section class="section membership" id="membership">
+      <div class="section-heading"><p class="eyebrow">SIMPLE MEMBERSHIP</p><h2>One affordable monthly plan</h2><p>Preview lessons are open. Full course access is planned for members.</p></div>
+      <div class="price-card"><div><span class="plan-label">ACADEMY MONTHLY</span><h3>UGX 1,000 <small>/ month</small></h3><p>Planned premium access for 30 days after a verified payment.</p></div><ul><li>All learning paths</li><li>Guided safe practice labs</li><li>Knowledge checks and progress</li><li>Course completion records</li></ul><button class="btn primary" id="paymentBtn" type="button">Payment setup coming soon</button><p class="payment-note" id="paymentNote">MTN MoMo and Airtel Money checkout are not connected yet. No payment is collected on this demo site.</p></div>
+    </section>
+    <section class="section faq"><div class="section-heading"><p class="eyebrow">GOOD TO KNOW</p><h2>Learn ethically</h2></div><div class="faq-item"><h3>Is this for beginners?</h3><p>Yes. Start with computer and networking basics, then move into security concepts.</p></div><div class="faq-item"><h3>Will it teach phone hacking?</h3><p>It teaches how to secure Android devices and understand mobile security using authorized labs—not how to break into other people's phones.</p></div><div class="faq-item"><h3>Can I pay inside the app?</h3><p>Payment integration is a later setup step. A verified payment provider and secure server are required before accepting real money.</p></div></section>
+  </main>
+  <footer><strong>BWAYO HACKING ACADEMY PRO</strong><span>Educational cybersecurity training · Owner: BWAYO EMMANUEL</span><a href="../">Back to Bwayo Super App</a></footer>
+  <dialog id="lessonDialog"><form method="dialog"><button class="dialog-close" aria-label="Close">×</button></form><p class="eyebrow" id="lessonCategory"></p><h2 id="lessonTitle"></h2><div id="lessonBody" class="lesson-body"></div><button class="btn primary" id="quizBtn" type="button">Take quick knowledge check</button><p id="quizResult" class="quiz-result" aria-live="polite"></p></dialog>
+  <script src="app.js"></script>
+</body>
+</html>
